@@ -1,0 +1,25 @@
+aid: 100x
+name: 100x
+description: '100x is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio;
+  backed by y-combinator) and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/100x/apis.yml
+x-type: company
+x-source: harvest:vc-portfolio
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-06'
+modified: '2026-12-06'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+x-backed-by:
+- y-combinator
+common:
+- type: Website
+  url: https://100x.bot?utm_source=inbound&utm_medium=bookface&utm_campaign=yc&utm_id=122
